@@ -1,0 +1,1 @@
+https://gist.githubusercontent.com/davila7/5b07f55a6e65a06c121da9702d10c2e2/raw/f5fe9fbea216bcc0339cc57f071c5e4054a7025d/ghostty_config
