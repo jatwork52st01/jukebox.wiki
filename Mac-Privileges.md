@@ -1,1 +1,0 @@
-https://github.com/SAP/macOS-enterprise-privileges/releases
